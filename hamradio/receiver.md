@@ -95,3 +95,131 @@ https://nuclearrambo.com/wordpress/designing-and-testing-a-low-noise-amplifier-p
 Schematic and board layout is shown. Gerber files available for download.
 https://nuclearrambo.com/wordpress/designing-and-testing-a-low-noise-amplifier-part-2/
 Explains testing done using NanoVNA and TinySA, and RTL-SDR.
+
+### Transition frequency
+
+Transition frequency (fT) of a transistor is the frequency at which the current gain (β or hFE) drops to 1.
+
+f Max or maximum oscillation frequency is the frequency at which a transistor's power gain drops to 1.
+Beyond this point it can no longer amplify signals efficiently.
+fMax is typically higher than fT.
+
+fT is bias dependent.
+
+### Impedance matching
+
+Must consider impedance matching for every stage in a receiver, or transmitter.
+Between amplification stages, filters etc.
+
+50 ohm is most common standard towards antenna. And also between modules.
+
+Dedicates circuit blocks used for impedance matching.
+
+- L match. LC match networks
+- T match.
+- PI match.
+- Transformer
+- 
+
+#### Compex impedances
+
+When the impedance is not purely resistive, but has inductive or capacitive element.
+
+Can be matched by first ignoring the reactive element. Considering only the reactive.
+Then consider what reactive elements are part of source/load.
+If we have the same component in series, the can removing the amount reactance that we already have. To not get too much. Absorbtion method.
+If we have the different component in series, then can add the amount reactance we already have. To cancel out. Resonance method.
+NOTE: summing/difference the reactances, not the component values!
+
+In complex reactance inductive is positive (+j), capacitive is negative -j.
+
+#### Smith chart
+The Smith chart is commonly used tool to help design impedance matching solutions.
+
+Interactive Smith chart tool. Can add circuit elements. Shows effect on the Smith chart.
+https://onlinesmithchart.com/
+
+51 - LC Matching Networks - Part 2 (M0NTV Homebrewing).
+Shows show to use Smith chart figure out component values.
+https://www.youtube.com/watch?v=wzp2lC87JVs&t=235s
+
+#### S-parameters
+
+S11 - reflection coefficient at port 1.
+S12 - transmission coefficient
+S21 - gain/loss
+S22 - reflection coefficient at port 2.
+
+Usually want reflection to be under -10dB.
+
+ngspice can do S-parameter analysis.
+
+#### Using solvers
+
+Shows how to use scipy.optimize to find L and C values for impedance metching
+https://scikit-rf.readthedocs.io/en/latest/examples/matching/Impedance%20Matching.html
+
+#### L match
+
+Consists of a a series reactance and a parallel reactance.
+Most commonly an inductor and a capacitor. But conceptually can be two capacitors or two inductors.
+The parallel reactance is always towards the higher impedance side.
+Low pass: inductance in series, capacitance in a parallel. 
+High pass: capacitance in series, inductance in a parallel. 
+
+The radio of impedance transformation also determines Q, which gives the usable bandwidth.
+
+https://eng.libretexts.org/Bookshelves/Electrical_Engineering/Electronics/Microwave_and_RF_Design_III_-_Networks_(Steer)/06%3A_Chapter_6/6.4%3A_The_L_Matching_Network
+
+#### T match
+
+Two L networks connected back-to-back.
+Have to chose an intermediate impededance (at the middle).
+Usually a step between the input and output impedance.
+
+Series - Parallel - Series.
+
+#### PI match
+
+Parallel - Series - Parallel.
+Dual of a T nework.
+
+Can have just resistive components. Will then have losses. Often called a PI attenuator.
+
+
+## Gain blocks
+
+RF amplifiers designed to be easy to use.
+Impedance matched input and output.
+Typically wideband.
+Fixed gain.
+
+Examples: PGA-103+
+
+
+Several support DC bias via the RF output.
+Internally is typically a Darlington transistor pair.
+
+Gain block RF Amplifiers – Theory and Design [1/2] (FesZ Electronics)
+https://www.youtube.com/watch?v=8myFI-tmowo
+
+Shows building an RF gain block using a single transistor.
+Explains bias Tee usage.
+
+Gain block RF Amplifiers – Theory and Design [2/2] (FesZ Electronics)
+https://www.youtube.com/watch?v=9m9lW0dX3n4
+Used a copper tube as shielded casing.
+
+P1dB. Is the amplitude where output power drops by 1db.
+End of linear region. Measures gain compression.
+
+Psat. Where no additional output power.
+
+## Norton amplifier
+
+Classic type of broadband RF low-noise amplifier.
+Widely used in ham radio and receiver front-ends.
+Uses transformer coupling to achieve negative feedback.
+Invented by Dave Norton at ANZAC in 1975.
+
+
