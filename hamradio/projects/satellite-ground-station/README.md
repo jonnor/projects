@@ -11,18 +11,17 @@ Recommended to have a bandpass and LNA.
 
 - Quarterwave. Assemble antenna
 - Quarterwave. Measure with NanoVNA
-- Buy materials. Clas/Kjell
-https://www.kjell.com/no/produkter/lyd-og-bilde/foto-og-video/minnekort/sandisk-microsd-ultra-go-minnekort-32-gb-120-mbs-p66739
-https://www.kjell.com/no/sok?q=RG59&search=true
-https://www.clasohlson.com/no/p/11-992-4
-https://www.clasohlson.com/no/Skive-DIN-125-A/p/11-1203-4
-https://www.clasohlson.com/no/Tannskive-DIN-6798/p/31-2698-4
-- Setup SatNOGS on RPI. !Need 32 GB card
-- Turnstile. Assemble antenna
+- Turnstile. Assemble antenna. WIP
 - Turnstile. Measure antenna with NanoVNA
 - Turnstile. Test with RTL-SDR
 - Receive Heltec V3 433Mhz
 - Setup TinyGS station
+
+## DONE
+
+- Ordered Heltec 433 Mhz
+- Tested LNA, bandpass. Including bias Tee power
+- Setup SatNOGS on RPI. !Need 32 GB card
 
 ## Ideas
 
@@ -62,6 +61,41 @@ Hostname: jon-satnogs
 ```
 
 https://network.satnogs.org/stations/5310/
+
+
+### Scheduling observations
+
+https://network.satnogs.org/observations/new/
+
+### Details about RPI setup
+
+Runs as docker containers
+
+```
+jon@jon-satnogs:~ $ sudo docker container list                                                                                                                              
+CONTAINER ID   IMAGE                                 COMMAND                  CREATED             STATUS          PORTS     NAMES                                           
+bbdf68e807d8   librespace/satnogs-client:2.1.4-694   "satnogs-client"         30 minutes ago      Up 8 minutes              satnogs_satnogs-client                          
+f0e04f7167f1   librespace/hamlib:4.5.4-39            "/usr/local/bin/dock…"   55 minutes ago      Up 11 minutes             satnogs_rigctld                                 
+223f7586a1ff   librespace/satnogs-config:1.2-284     "/bin/sh -c 'trap : …"   About an hour ago   Up 11 minutes             ansible_satnogs-config                          
+23579ddadaa5   librespace/ansible:9.13.0             "/bin/sh -c 'trap : …"   About an hour ago   Up 11 minutes             ansible_ansible  
+```
+
+Client does most of the work. Including communication with RTL-SDR, and with the API.
+```
+sudo docker exec -it  satnogs_satnogs-client  SoapySDRUtil --find
+```
+
+```
+Found Rafael Micro R828D tuner
+RTL-SDR Blog V4 Detected
+Found device 0
+  driver = rtlsdr
+  label = Generic RTL2832U OEM :: 00000001
+  manufacturer = RTLSDRBlog
+  product = Blog V4
+  serial = 00000001
+  tuner = Rafael Micro R828D
+```
 
 ## Antenna
 
@@ -106,6 +140,15 @@ Outer diameter 6.1 mm.
 2x wide
 
 
+### LNA setup
+
+Does not support external bias Tee out-of-the-box.
+But it should be possible by shorting output DC blocking cap C11?
+Might also need to remove the L1 inductor that injects from DC path.
+433 Mhz version has SAW filter IC. HDF6405
+And a MMIC gain block, Qorvo TQP3M9009.
+
+
 ### References
 
 #### alicja.space
@@ -117,6 +160,15 @@ Used 3/8 wavelenght distance to reflectors.
 
 Measured SWR around 1.8 for 435.500 Mhz.
 Was near 1 slightly below 400 Mhz! 380-390 Mhz.
+
+
+LNA for sattelite in 440 Mhz range.
+https://github.com/alicjamusial/LNA
+
+Built around PGA-103+ gain block.
+
+How to power with bias Tee?
+I think shorting C7, and removing L5 would be enough.
 
 #### Ivo I6IBE
 

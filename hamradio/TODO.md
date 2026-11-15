@@ -58,11 +58,7 @@ Frekvensbånd i båndplanen
 - Build a bandpass filter. WIP with Martin
 - Receive data from sattelite using SatNOGS (FM 435 Mhz). WIP
 - Receive data from sattelite using TinyGS (LoRa 433 Mhz). WIP
-- Setup a mini shack server using RPI 3b.
-MeshCore USB companion. 
-RTL-SDR APRS igate with graywolf
-OpenWebRX with RTL-SDR?
-SDRangel with RTL-SDR? https://github.com/f4exb/sdrangel/wiki/SDRangel-server
+- Setup SvxLink repeater. Using UV-K5 with AOIC?
 
 # Ideas
 
@@ -72,13 +68,13 @@ Maybe
 
 Ideas
 
-- 
+- Track acceleration at antenna, correlate with wind
 
 # DONE
 
 Latest entries up front.
 
-- Receive FT8 with RTL-SDR and OpenWebRX on 40m/20m/80m. Using EFHW antenna.
+- Receive FT8 and SSB with RTL-SDR and OpenWebRX on 40m/20m/80m. Using EFHW antenna.
 - Setup OpenWebRX with RTL-SDR on PI.
 - Made Moxon LoRa antennas and verified with VNA
 - Measured stock Lora antennas with VNA
@@ -94,8 +90,81 @@ Latest entries up front.
 - Setup custom CHRIP plugin for F4HWN on UV5K
 - Flashed custom F4HWN firmware onto UV5K radio
 
+## SDR
+
+Test SDRangel with RTL-SDR?
+As OpenWebRX alternative
+https://github.com/f4exb/sdrangel/wiki/SDRangel-server
+
+Test SDR# with RTL-SDR
+Especially the scanner functionality
+
+## Radio gear setup
+
+Much of this I would like to be portable.
+Not in shack.
+
+Functionality
+
+- MeshCore USB companion
+- TinyGS satelite 433 Mhz
+- SatNOGS satelite 435 Mhz
+- HF 20 meter. FT8 and SSB
+- VHF 2 meter. For checkin
+
+RFI is important to manage.
+USB cables must have RF chokes. Ferrites
+Main lines should be filtered
+Should have dedicated RF ground
+
+Use a single mast.
+And attach units out from there?
+UFH and VHF can fit multiple antennas on one.
+
+
 # After license
 
-- Build a QRP QMX+ kit.
+- Buy a 
+
+## HF radio for portable use
+- SSB primary, FT8 secondary
+- 20 meter band is most important
+- Should computer in convenient manner. CAT and audio over USB, preferred.
+
+#### QRP Labs QMX+
 160-6m multi-mode transceiver
 https://qrp-labs.com/qmxp.html
+
+#### QRP Labs QMX
+Five-band (80, 60, 40, 30 and 20m)
+https://qrp-labs.com/qmx.html
+Much lighter than QMX+
+
+Built-in SWR metering. And SWR protection.
+
+ QMX SWR features in firmware 1_00_010
+https://www.youtube.com/watch?v=zMHaZ8ixV3s
+
+There are mods which add a built-in speaker as well as USB-PD.
+
+#### (tr)uSDX
+https://dl2man.de/
+
+People say the audio on speaker is pretty bad.
+Some say it is goes out of tune a bit.
+When built as a kit, needs to be done right.
+
+#### Xiegu G106 
+- No USB audio/CAT control.
+
+## HF radio software
+
+#### qFT8
+Can get audio and CAT control over USB.
+Supports many radios. Including QMX.
+Supports digimodes and SSB.
+Has waterwall.
+Runs on Android and Linux.
+https://qft8.com/#download
+
+

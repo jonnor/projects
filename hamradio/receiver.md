@@ -186,6 +186,19 @@ Dual of a T nework.
 
 Can have just resistive components. Will then have losses. Often called a PI attenuator.
 
+### Impedance transformers
+
+Often transformers used for this are specified in terms of impedance ratio.
+Voltage/turns ratio is the square root of this.
+Common impedance ratios are 1:1, 4:1, 9:1, 16:1, 49:1.
+https://www.youtube.com/watch?v=sVJ8XDYk7p4
+
+4:1 can be made using bifilar windings paired up, and then one winding is connected in series with the other.
+9:1 in same manner using trifilar windings.
+Two variations, Ruthroff (most common) and Guanella.
+
+It is possible to wind tri or quadfilar on a single core.
+And then be able to use it as either 4:1, 9:1, 16:1 by picking the windings.
 
 ## Gain blocks
 

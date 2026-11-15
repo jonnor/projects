@@ -18,3 +18,16 @@ gr-lora
 https://github.com/rpp0/gr-lora
 GNU Radio blocks for receiving LoRa modulated radio messages using SDR.
 ? Last update in 2021?
+
+## Uses of LoRa
+
+Messaging
+- MeshCore / Meshtastic
+
+IoT sensors
+- LoraWAN
+- ThingsNetwork
+
+Sattelite
+
+- TinyGS
