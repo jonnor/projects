@@ -4,9 +4,14 @@
 Pre exam
 
 - Register for quizzes in Moodle
-- Register for radiokurs.no, download previous exams
-- Complete the entire course by NRRL
 - Do the quizzes on Moodle
+- Read new guidelines for test
+https://nrrl.no/nyheter/veiledning-fra-nkom-om-radioamatorforskriften/
+https://nkom.no/frekvenser-og-elektronisk-utstyr/radioamator
+- Make overview of Q codes (bold in book, from guideline)
+- Make overview of important formulas
+- Write overview of bands
+- Review below list of
 - Make flash cards for exam topics
 - Read the law. https://lovdata.no/dokument/LTI/forskrift/2026-03-23-465
 - Do the trial
@@ -34,22 +39,30 @@ How does inductor value change with turns
 decibel. Typical values in gain and vv.
 Amplitude vs power
 
+Phonetic alphabet
+
+Frekvensbånd i båndplanen. Start og stopp.
+80,40,20,15,10,2m,70cm
+
+Antenna gain. dbi versus dbd. Isotropic vs dipole
+
 Speilfrekvens. Beregning
+
+Lagene i ionosfæren og deres effekt
+MUF i relasjon til solaktivitet.
+Brukbar frekvens øker med økende solaktivitet.
 
 Intermodulasjon og inteferens
 
-Lagene i ionosfæren og deres effekt
-MUF i relasjon til solaktivitet
 
 Ringmodulatoren. SSB generation
-
-Phonetic alphabet
-
-Frekvensbånd i båndplanen
 
 # Questions
 
 - What is a counterpoise?
+For an antenna, a counterpoise is a conductor or structure that acts as an artificial RF ground or return path,
+while radials are wires extending outward from a feed point like spokes on a wheel.
+A radial system can act as a counterpoise, but not every counterpoise is made of radials.
 
 # Projects
 
@@ -69,6 +82,11 @@ Maybe
 Ideas
 
 - Track acceleration at antenna, correlate with wind
+
+# Stuff needed
+
+Dielectric grease
+https://www.digikey.no/no/products/detail/mg-chemicals/8462-85ML/6035523?srsltid=AYCX9vK9RXTg0rbDUsKctdzx3ws0CKfTI8wSk0uzqiSWivUgZKSSiSpU
 
 # DONE
 

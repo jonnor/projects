@@ -1,5 +1,17 @@
 
-## Sept 16
+### Receiver principles
+
+**Direct conversion receiver**. Aka Zero-IF receiver.
+Vulnerable to offset voltages that can saturate the subsequent stages.
+
+**Superheterodyne**. Uses one or more Intermediate Frequencies.
+Makes it easier to design selective filters and support multiple bands.
+
+**Direct sampling receiver** (SDR). Only bandpass and LNA needed, before going into high-speed A/D converter.
+
+## Hacking
+
+#### Sept 16
 
 LC filter
 
@@ -66,6 +78,43 @@ Latter is adapted from a circuit in the ARRL Handbook.
 https://sound-au.com/articles/am-radio.htm
 
 Suitable JFET SMD? MMBFJ310
+
+### Product detector
+
+For SSB. Can also do AM?
+
+Mohican Solid-State Product Detector
+https://www.qsl.net/w/wb4kdi/Heathkit/Mohican/ProductDetector.html
+
+### Double balanced mixers
+
+Double balanced mixers can be used for multiple purposes
+
+- Carrier supression
+- Amplitude modulation
+- Syncronous detection
+- FM detection
+- Phase detection
+- Product detector (SSB)
+
+IIP3 is a core performance metric for a mixer.
+
+MC1496 / LM1496. Old bipolar Gilbert-cell IC. Popular in many older ham radio designs, both receivers and transceivers.
+Functions as Four-Quadrant Analog Multiplier. Gilbert cell is a particular popular topology.
+
+AD834 or AD835 is a modern alternative.
+
+AD831 is higher performance. Can run on single supply.
+Cost 30 USD+
+
+SMA5101. Low-cost SMD mixer.
+
+SA602 / NE602 / NE612 / SA612. Double balanced mixer with integrated oscillator.
+Out of production in 2023.
+https://pa3fwm.nl/technotes/tn34-gilbert-cell-mixer.html
+Goes into detail about Gilbert cells
+
+
 
 
 ### Bias-Tee
