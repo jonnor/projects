@@ -16,7 +16,7 @@ Donald K. Weaver (1956).
 
 
 #### Phillips AN1981 New low-power single sideband circuits (1997)
-Examples using SA602, chip with double balanced mixer with integrated oscillator.
+Examples using1 SA602, chip with double balanced mixer with integrated oscillator.
 
 #### The Polar Explorer (2017)
 Brian Machesney, K1LI

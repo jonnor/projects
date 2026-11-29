@@ -3,18 +3,16 @@
 
 Pre exam
 
-- Register for quizzes in Moodle
+- Review failed questions from trial exam
+
+- Go through all circuit images in book. Memorize their functions.
+Oscillators
+- Expand formulas a bit?
 - Do the quizzes on Moodle
 - Read new guidelines for test
 https://nrrl.no/nyheter/veiledning-fra-nkom-om-radioamatorforskriften/
 https://nkom.no/frekvenser-og-elektronisk-utstyr/radioamator
-- Make overview of Q codes (bold in book, from guideline)
-- Make overview of important formulas
-- Write overview of bands
-- Review below list of
-- Make flash cards for exam topics
-- Read the law. https://lovdata.no/dokument/LTI/forskrift/2026-03-23-465
-- Do the trial
+- **Make overview of important formulas**
 - Complete the exam
 - Get the call sign
 
@@ -29,10 +27,39 @@ Post certification
 
 # Stuff to check more
 
+Rules for international use.
+Who can get norwegian license/callsign?
+Tysk amatør bor i Norge. Kan få lisens. Uten ny prøve eller med? HAREC?
+På Svalbard skal bruke JW/ prefix
+
+Meteor-scatter.
+Egnet frekvensområde. 50 MHz - 148 MHz ??
+Earth-moon-earth.
+Aurora scatter.
+CW over SBB/AM/FM. Hvorfor?
+
+Peak2peak sinus. 2 * 1.41 * Vrms
+
+Speilfrekvens. Beregning
+Sjekk tentamen oppgave!
+
+## Stuff already reviewed
+
+Strøm/spenningforhold gjennom kondensator og induktor
+Kondensator. Strøm ligger 90 grader foran spenning
+Induktor. Spenning ligger 90 grader foran strøm
+
+Antennekonstrunkstrusjon med traps.
+Hvordan fungerer traps
+Hva slags antenne tilpasning.
+Båndstopp filter
+
 Parallel and series resonance.
-How are bandstop vs bandpass
+What is bandstop vs bandpass configuration
 How does resonance frequency change with inductor and capacitor
 Formula for resonance
+What is impedance in the passband
+What is impedance in the stopband
 
 How does inductor value change with turns
 
@@ -46,14 +73,11 @@ Frekvensbånd i båndplanen. Start og stopp.
 
 Antenna gain. dbi versus dbd. Isotropic vs dipole
 
-Speilfrekvens. Beregning
-
 Lagene i ionosfæren og deres effekt
 MUF i relasjon til solaktivitet.
 Brukbar frekvens øker med økende solaktivitet.
 
 Intermodulasjon og inteferens
-
 
 Ringmodulatoren. SSB generation
 

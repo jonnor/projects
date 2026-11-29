@@ -115,6 +115,23 @@ https://pa3fwm.nl/technotes/tn34-gilbert-cell-mixer.html
 Goes into detail about Gilbert cells
 
 
+Rockmite. Simple tranceiver. Direct conversion receiver built using SA602.
+https://www.n1fd.org/2019/04/18/rockmite-part-1/
+
+### Gilbert cell
+
+Consists of 3 differential amplifiers. Using bipolar transistors.
+
+Matched transistors will be important. Either dual or quad.
+
+
+Gilbert Cell Mixer - NA5Y
+https://www.youtube.com/watch?v=RlLxUJ6XwQI
+Shows a discrete version. Explains how it functions on schematic.
+
+223: Basics of the Gilbert Cell | Analog Multiplier | Mixer | Modulator. w2aew
+https://www.youtube.com/watch?v=7nmmb0pqTU0
+
 
 
 ### Bias-Tee
@@ -283,5 +300,21 @@ Classic type of broadband RF low-noise amplifier.
 Widely used in ham radio and receiver front-ends.
 Uses transformer coupling to achieve negative feedback.
 Invented by Dave Norton at ANZAC in 1975.
+
+
+## SDR Receivers 
+
+https://github.com/m0nka/mcHF/
+
+Community mailing list for SDR ham radio
+https://groups.io/g/SoftwareControlledHamRadio
+3,058 Members, 4,972 Topics 
+
+QRP Labs QSX architecture
+SI5351 synth.
+The two 12-bit ADCs inside the STM32F4 microcontroller are used for microphone inputs on transmit,
+and the 12-bit DACs used to drive the I & Q channels that feed the transmit modulator (QSE).
+12-bits is plenty for SSB! Using the internal 12-bit ADC and DAC peripherals is a great way
+to reduce parts count and save costs.
 
 

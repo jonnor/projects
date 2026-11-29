@@ -37,6 +37,54 @@ May destroy the transmitter.
 
 A portable 1/4 wave ground plane, made from wires and sticks.
 
+## Traps
+
+Traps allow building multi-band antennas, which are resonant on each band.
+Allows to select bands without needing an antenna tuner.
+
+Traps are most popular in dipole antenna. Secondly with EFHW.
+Can also be done with a monopole.
+
+Trap is a parallel LC circuit inserted into along the length of the antenna.
+The trap acts as a bandstop with high impedance at resonance, making the antenna seem "cut off" at that length at the frequency. 
+One technique is to resonate each trap in the middle of the ham bands, while the other is to resonate the traps between ham bands.
+The latter, while less intuitive, can offer more bands with fewer traps, as well as greater efficiency.
+
+The traps also shorten the antenna length. Effect is higher for the longer bands.
+
+Can be built with coil and (high voltage) capacitor, or with coax cable.
+
+Trap using coax-cables.
+The inner conductor and the screen form the C, the screen is the inductivity of the trap.
+The main problem is that we cannot change L and C individually.
+Coax-cables have a C of 60-100pF/m, see tables with the data of the cables.
+
+Trap using self-made coil inductor and a tubular capacitor.
+Trap using commercial inductor and capactitor.
+
+Traps are built and then tuned independently. And then tested in complete antenna.
+Need to suspend the trap when testing, to eliminate environmental parasitics.
+Testing traps resonance frequency is done with a loop and SWR meter or VNA.
+
+Traps can be made with different ratio of capacitor value to inductor.
+This influences bandwidth considerably.
+
+The traps have a Quality factor Q. Want it to be 100 or over.
+Q of a trap (parallel LC) combines as parallel resistors.
+Qtrap = (Ql * Qc) / ( Ql + Qc ) 
+For capasitor, Q is negativly prortional with ESR.
+Higher voltage ratings often have higher ESR.
+
+References
+
+- https://k7mem.com/Ant_Trap_Antenna.html
+-  Trapped Antenna Design & Build (008g1)
+https://www.youtube.com/watch?v=8T6aldrwKak
+Q of the trap. 
+-  HF Antenna Micro-Traps - DIY Build Project (K6ARK Portable Radio)
+https://www.youtube.com/watch?v=-qfCQTZSIus
+Making small traps using SMD capacitors 0805 and with small toroid. On perfboard.
+
 ## Turnstile antenna
 
 Aka crossed-dipole antenna.
@@ -53,6 +101,7 @@ Practical build using 3d-printed parts.
 ! need 75 ohm cable stub
 Ex RG59
 https://www.kjell.com/no/sok?q=RG59&search=true
+!!! had aluminium shield. Extremely hard to solder
 
 4mm tubes
 https://www.elefun.no/vare-27547/materialer-metall-ror-ks-aluminiumsror-4mm-3stk
