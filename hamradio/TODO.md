@@ -1,95 +1,20 @@
 
 # License
 
-Pre exam
-
-- Review failed questions from trial exam
-
-- Go through all circuit images in book. Memorize their functions.
-Oscillators
-- Expand formulas a bit?
-- Do the quizzes on Moodle
-- Read new guidelines for test
-https://nrrl.no/nyheter/veiledning-fra-nkom-om-radioamatorforskriften/
-https://nkom.no/frekvenser-og-elektronisk-utstyr/radioamator
-- **Make overview of important formulas**
-- Complete the exam
-- Get the call sign
-
 Post certification
 
-- Register in a logbook
-- First contacts
+- Register online with NKOM
+- Register in a logbook. QRZ.com
+- Checkin to Oslo ring on 2M
+- First Tiles-on-the-air TOTA
+- Checkin to Innlandsnettet on 2M. https://innlandsnettet.no/kart/
 - First POTA/SOTA
 - First QSO over sattelite
-- Do a presentation on LoRa/MeshCore
 - Read the ITU R SM.329
+- Do a presentation on LoRa/MeshCore
 
-# Stuff to check more
-
-Rules for international use.
-Who can get norwegian license/callsign?
-Tysk amatør bor i Norge. Kan få lisens. Uten ny prøve eller med? HAREC?
-På Svalbard skal bruke JW/ prefix
-
-Meteor-scatter.
-Egnet frekvensområde. 50 MHz - 148 MHz ??
-Earth-moon-earth.
-Aurora scatter.
-CW over SBB/AM/FM. Hvorfor?
-
-Peak2peak sinus. 2 * 1.41 * Vrms
-
-Speilfrekvens. Beregning
-Sjekk tentamen oppgave!
-
-## Stuff already reviewed
-
-Strøm/spenningforhold gjennom kondensator og induktor
-Kondensator. Strøm ligger 90 grader foran spenning
-Induktor. Spenning ligger 90 grader foran strøm
-
-Antennekonstrunkstrusjon med traps.
-Hvordan fungerer traps
-Hva slags antenne tilpasning.
-Båndstopp filter
-
-Parallel and series resonance.
-What is bandstop vs bandpass configuration
-How does resonance frequency change with inductor and capacitor
-Formula for resonance
-What is impedance in the passband
-What is impedance in the stopband
-
-How does inductor value change with turns
-
-decibel. Typical values in gain and vv.
-Amplitude vs power
-
-Phonetic alphabet
-
-Frekvensbånd i båndplanen. Start og stopp.
-80,40,20,15,10,2m,70cm
-
-Antenna gain. dbi versus dbd. Isotropic vs dipole
-
-Lagene i ionosfæren og deres effekt
-MUF i relasjon til solaktivitet.
-Brukbar frekvens øker med økende solaktivitet.
-
-Intermodulasjon og inteferens
-
-Ringmodulatoren. SSB generation
-
-# Questions
-
-- What is a counterpoise?
-For an antenna, a counterpoise is a conductor or structure that acts as an artificial RF ground or return path,
-while radials are wires extending outward from a feed point like spokes on a wheel.
-A radial system can act as a counterpoise, but not every counterpoise is made of radials.
 
 # Projects
-
 
 - Build a CW transmitter and receiver. WIP med Martin
 - Build a bandpass filter. WIP with Martin
@@ -137,6 +62,7 @@ Latest entries up front.
 Test SDRangel with RTL-SDR?
 As OpenWebRX alternative
 https://github.com/f4exb/sdrangel/wiki/SDRangel-server
+Especially the scanner functionality
 
 Test SDR# with RTL-SDR
 Especially the scanner functionality

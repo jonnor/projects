@@ -37,6 +37,13 @@ May destroy the transmitter.
 
 A portable 1/4 wave ground plane, made from wires and sticks.
 
+## Counterpoise
+
+For an antenna, a counterpoise is a conductor or structure that acts as an artificial RF ground or return path,
+while radials are wires extending outward from a feed point like spokes on a wheel.
+A radial system can act as a counterpoise, but not every counterpoise is made of radials.
+
+
 ## Traps
 
 Traps allow building multi-band antennas, which are resonant on each band.
