@@ -37,12 +37,48 @@ May destroy the transmitter.
 
 A portable 1/4 wave ground plane, made from wires and sticks.
 
+## J-pole
+
+The J-Pole antenna was invented by Hans Beggerow in 1909 for use in Zeppelin airships.
+Basically a folded dipole.
+
+## Slim Jim
+Popular further development on the J-Pole concept.
+Folds the upper portion of the antenna onto itself shortening its overall length.
+
+Should have a balun. A clip-on ferrite can be used.
+
+Rollup Slim Jim made with 300 ohm balanced ladder line
+https://www.essexham.co.uk/slim-jim/
+
+
+BUILD a HamThings Roll-up Antenna!
+https://www.youtube.com/watch?v=Hp_IfYyad-c
+Slim Jim using a 300 ohm ladder line and a copper cable.
+Using a short coax to a BNC connector as the connection.
+Using the coax as an "ugly balun".
+
+Ultra light weight Waterproof Compact Portable DIY Adjustable 2m J Pole Ham radio Antenna Pota Sota (MrMuDs)
+https://www.youtube.com/watch?v=QBXRZAnvhaM
+Made with foil tape on plastic webbing.
+Seems to be 2 inch / 50 mm width?
+Adjustable contact point. Using 3d printed part. Can tune with it. Or do 2m/70cm.
+
+ve7scc VFH/UFH roll up cloth Slim Jim antenna
+https://www.ve7scc.org/vhf-uhf-roll-up-cloth-slim-jim-antenna/
+Using 10mm faraday Tape onto 50 mm fabric tape.
+
+https://km1ndy.com/build-2m-roll-up-slim-jim-antenna-crimp-pl259-uhf-connector/
+
+DBJ-1 and DBJ-2 antennas by Ed Fong
+https://edsantennas.weebly.com/about.html
+
+
 ## Counterpoise
 
 For an antenna, a counterpoise is a conductor or structure that acts as an artificial RF ground or return path,
 while radials are wires extending outward from a feed point like spokes on a wheel.
 A radial system can act as a counterpoise, but not every counterpoise is made of radials.
-
 
 ## Traps
 

@@ -18,6 +18,9 @@ Collection of online accessible SDR receivers across the entire world.
 - [QTH.COM FCC Callsign Lookup](https://www.qth.com/callsign.php)
 - [OpenWebRX documentation](https://fms.komkon.org/OWRX/#Docs). Describes many radio one can receive to using RTL-SDR etc.
 - [Signal Identification Guide](https://www.sigidwiki.com/wiki/Signal_Identification_Guide). How to identify radio signals from example sounds and waterfall diagrams.
+- [RTLSDR-Airband](https://github.com/rtl-airband/RTLSDR-Airband). Multichannel AM/NFM demodulator using SDR. Designed for unattended use.
+- [Line of Sight calculator](https://www.altimetercloud.com/tools/line_of_sight/).
+Looksup altitude profile for 2 points on map, checks link budget.
 
 ## Terminology
 
