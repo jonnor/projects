@@ -14,15 +14,35 @@ https://armel.github.io/uvstudio/#apps
 
 ## Channel configuration
 
-Useful for QTH near Oslofjord.
+Useful for QTHs in Oslofjord area.
 
 - Oslo area repeaters. From NRRL list
 - Tønsberg area repeaters. https://la1t.no/repeatere/
 - Innlandsnettet. https://innlandsnettet.no/repeatere/
 
-FIXME: Stokke repeater
+## Scanning
+
+Each channel can be assigned to a scan list (1-20).
+Can be done with button 5.
+Can be done via CHIRP, if enabling extended fields.
+
+Scan list 1: Oslo QTH
+Scan list 2: Tonsberg QTH
+
+When in scan mode:
+
+Button 1. Stop/start scan.
+Button 2. Scan mode. List/Mix/All
+Priority scan. 1/2. Will scan between each of the others.
+
+M. Temporary skip channel
+
 
 ## Repeater test Tønsberg QTH
+
+With UV-K5 and 15 cm whip.
+Status. Good coverage to the south.
+Limited to the north.
 
 Working
 ```

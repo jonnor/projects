@@ -41,6 +41,7 @@ https://www.digikey.no/no/products/detail/mg-chemicals/8462-85ML/6035523?srsltid
 
 Latest entries up front.
 
+- Learned how to setup repeaters and scan lists on UV-K5.
 - Receive FT8 and SSB with RTL-SDR and OpenWebRX on 40m/20m/80m. Using EFHW antenna.
 - Setup OpenWebRX with RTL-SDR on PI.
 - Made Moxon LoRa antennas and verified with VNA
